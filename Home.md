@@ -4,7 +4,7 @@ The purpose of this wiki is to include the "what, how, why, and when" informatio
 
 For day-to-day project details, see [our project board](https://github.com/users/NAretakis/projects/2/views/1). But we are using this wiki to document progress and outputs from our workstream's work. 
 
-[[Hello]]
+![[Hello]]
 MITA-State-Self-Assessment
 This repository will be used to research and recommend a reimagined Medicaid Information Technology Architecture (MITA) State Self-Assessment tool that is less burdensome and more useful to states and the Centers for Medicare and Medicaid Services (CMS).
 
