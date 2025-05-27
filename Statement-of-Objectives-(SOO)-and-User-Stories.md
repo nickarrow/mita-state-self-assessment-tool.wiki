@@ -30,7 +30,7 @@ Based on the user stories provided, the primary objectives for the MITA State Se
 5. As a state user I need the SS-A Tool to be built on technology that is accepted as secure/usable/ and easily managed by my State IT Department so that I can allow state user to utilize the tool
 
 ### FIRST ASSESSMENT - Need a user story for doing a first-time MITA assessment
-1. As a State User I need MITA 4.0 Business Processes uploaded into the tool so that I can reference the proposed Business Processes so that I have a reference point when documenting my state’s processes
+1. As a State User I need store the key elements of the architecture (incorporating Outcomes and ORBIT) ~~MITA 4.0 Business Processes uploaded into the tool so that I can reference the proposed Business Processes so that I have a reference point when documenting my state’s processes~~
 2. As a State User I need to be able to reference the MITA Maturity definitions within the tool so that I am not toggling back and forth between multiple documents
 3. As a Supervisor I need to be able to assign my staff to complete different Business Areas within the toll so that I can have different members of my team own responsibility for different sections of the MITA SS-A
 
