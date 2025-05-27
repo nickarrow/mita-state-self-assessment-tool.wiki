@@ -1,4 +1,3 @@
-# Statement of Objectives (SOO) and User Stories
 ## Statement of Objectives
 The overall goal of the MITA SS-A Tool is to streamline the MITA self-assessment process, improve collaboration and transparency, and provide states with a data-driven approach to MITA transformation and reporting.
 
